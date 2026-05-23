@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment and local-only config
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.local.example
+
+# Certificates / signing material
+*.pfx
+*.p12
+*.pem
+*.key
+*.jks
+*.keystore
+*.cer
+*.crt
+
+# Build output
+node_modules
+dist
+dist-ssr
+build-dist
+*.local
+src-tauri/target/
+
+# Packaged app artifacts
+*.msix
+*.msi
+tmp_doro.zip
+tmp_msix_unpack/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
